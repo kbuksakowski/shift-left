@@ -11,7 +11,7 @@ Inspired by [this post by lauren (@poteto)](https://x.com/poteto/status/21346802
 1. At the end of the session, type `/shift-left`. You can add a focus: `/shift-left the tests`.
 2. Claude reads the session transcript and lists the stumbles: your corrections, questions it could have answered itself, bugs others found in "done" work, and work it had to redo.
 3. It saves a prompt to `~/.shift-left/` and gives you one line to paste into a new session.
-4. The new session looks for the causes and proposes up to 5 changes: a hook, a script, a step in a skill, or a rule. It edits nothing until you pick.
+4. The new session looks for the causes and recommends up to 3 changes worth making: a hook, a script, a step in a skill, or a rule. Sometimes that is none. It edits nothing until you say OK.
 
 Why a new session? The old one tends to defend its own decisions, and may have lost its beginning to compaction.
 

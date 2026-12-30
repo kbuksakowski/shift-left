@@ -74,9 +74,13 @@ How to work:
 3. Choose the fix that works earliest and does not rely on anyone remembering it: a linter, test, hook or script first, then a step in a skill, then a rule in CLAUDE.md or the docs. If a rule was ignored, enforce it or shorten it; do not write it a second time.
 4. Skip one-offs and say that you skipped them. Prefer changing or removing a rule to adding one.
 
-First show me at most 5 proposals, most expensive stumble first. For each: what happened (quote), the cause, the file and the exact change, and the moment in that session when it would have helped. Do not edit anything until I pick the numbers.
+Recommend a change only if the stumble was costly or happened more than once, is likely to come back, and the fix is smaller than the problem. At most 3; one or none is a good result too. Do not invent scores.
 
-After I pick: make only those changes and check that they work. Do not commit. Do not copy secrets or personal data from the transcript into the project.
+Show me the recommended changes, most valuable first. For each: what happened (quote), the cause, the file and the exact change. List everything else in one line each, with the reason you skipped it.
+
+If you recommend anything, end with one question: "Apply the recommendation (1, 2)?", with the real numbers. "OK" means all of them. Do not edit anything before I answer. If you recommend nothing, say so and stop.
+
+After I agree: make only those changes and check that they work. Do not commit. Do not copy secrets or personal data from the transcript into the project.
 ````
 
 ## 4. Reply
