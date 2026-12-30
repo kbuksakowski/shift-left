@@ -86,9 +86,9 @@ After I agree: make only those changes and check that they work. Do not commit. 
 ## 4. Reply
 
 Do not print the prompt in the chat: terminals wrap long lines, which makes them hard to copy. In the user's language,
-give the number of stumbles and one line for each. End with the line to paste into a new session opened in the same
-project:
+give the number of stumbles and one line for each. End with one command that opens a new session in
+the same project and starts the analysis. Fill in the paths and keep it on one line. Do not split it into steps:
 
-```text
-Read <absolute path of the file> and follow it.
+```bash
+cd "<absolute path of the project>" && claude "Read <absolute path of the file> and follow it."
 ```
