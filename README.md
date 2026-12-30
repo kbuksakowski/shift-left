@@ -2,7 +2,7 @@
 
 A Claude Code skill for the end of a session in which you had to correct Claude. It helps you change your setup so that you don't write the same correction again.
 
-Inspired by [lauren (@poteto)](https://x.com/poteto):
+Inspired by [this post by lauren (@poteto)](https://x.com/poteto/status/2134680206749352047):
 
 > whenever you find yourself correcting your agent, tell it to "shift left"
 
